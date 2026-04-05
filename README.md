@@ -21,7 +21,7 @@ Le Produit le plus vendu est le Café, j'ai donc choisi d'afficher le dashboard 
 
 ![Capture d'écran du Focus Café](Images/Dashboard_2_2023.png)
 ---
-## 🛠️ Compétences Techniques Mise en Œuvre
+## 🛠️ Compétences Techniques Mises en Œuvre
 
 ### 🧠 Logique DAX (Data Analysis Expressions)
 * **Calcul de la Marge Brute :** Création de colonnes et mesures avec la fonction `SWITCH` pour appliquer des taux de marge différenciés par catégorie de produits.
@@ -31,10 +31,10 @@ Le Produit le plus vendu est le Café, j'ai donc choisi d'afficher le dashboard 
 * **Calcul du Chiffre d'Affaires :** Utilisation de la fonction d'itération `SUMX` pour multiplier les quantités par les prix unitaires (`SUMX(Transactions, [unit_price] * [transaction_qty])`).
 * **Volumes :** Calcul du volume total vendu ($235\text{K}$ unités).
 
-### 🧹 Préparation de Données (Power Query / M)
+### 🧹 Préparation de Données (Power Query)
 * **Nettoyage :** Transformation et typage des données.
 * **Paramètres Régionaux :** Conversion des formats de nombres (USD/FR) pour assurer la validité des calculs décimaux.
-* **Catégorisation :** Création de listes pour regrouper les catégories de produits (Café, Thén, Merchandising, etc.).
+* **Catégorisation :** Création de listes pour regrouper les catégories de produits (Café, Thé, Merchandising, etc.).
 
 ---
 
